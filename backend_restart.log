@@ -1,0 +1,522 @@
+INFO:     Started server process [22857]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+DEBUG: Extracted U10, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted V10, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+INFO:     127.0.0.1:57014 - "GET /wrf/wind?hour=0&level=-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59334 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+ecCodes provides no latitudes/longitudes for gridType='unstructured_grid'
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+INFO:     127.0.0.1:54956 - "GET /weather/point?lat=17.3&lon=78.5&hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /icon/lam?variable=t_2m&time_idx=0&level=-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57018 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52086 - "GET /icon/lam/bitmap?variable=t_2m&time_idx=0&level=-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52098 - "GET /icon/lam/wind?time_idx=0&level=-1 HTTP/1.1" 200 OK
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+INFO:     127.0.0.1:52098 - "GET /weather/point?lat=19.101421952544527&lon=78.1747017879831&hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52098 - "GET /status HTTP/1.1" 200 OK
+WARNING:  Exceeded concurrency limit.
+INFO:     127.0.0.1:39108 - "GET /weather/point?lat=13.908275266180938&lon=48.205078125000284&hour=0 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:39092 - "GET /icon/bitmap?variable=T_2M&forecast_hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39092 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39098 - "GET /icon/wind?forecast_hour=0&level=-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52098 - "GET /icon?variable=T_2M&forecast_hour=0 HTTP/1.1" 200 OK
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+INFO:     127.0.0.1:52098 - "GET /weather/point?lat=26.25973730476762&lon=79.58203124999994&hour=0 HTTP/1.1" 200 OK
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+INFO:     127.0.0.1:52098 - "GET /weather/point?lat=19.1304435128554&lon=77.56054687500014&hour=0 HTTP/1.1" 200 OK
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+INFO:     127.0.0.1:52098 - "GET /weather/point?lat=11.93810084155435&lon=59.894531250000114&hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52098 - "GET /status HTTP/1.1" 200 OK
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+INFO:     127.0.0.1:52098 - "GET /weather/point?lat=32.01349144383605&lon=15.333984375000083&hour=0 HTTP/1.1" 200 OK
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+INFO:     127.0.0.1:52098 - "GET /weather/point?lat=21.84703276618572&lon=76.41796875000001&hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52098 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52098 - "GET /icon?variable=T_2M&forecast_hour=undefined HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:60070 - "GET /icon/bitmap?variable=T_2M&forecast_hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60070 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60070 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60070 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48444 - "GET /icon/bitmap?variable=T_2M&forecast_hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48450 - "GET /icon/wind?forecast_hour=0&level=-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /icon?variable=T_2M&forecast_hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /icon/wind?forecast_hour=0&level=-1 HTTP/1.1" 200 OK
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+DEBUG: Extracted T2, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+INFO:     127.0.0.1:57014 - "GET /weather/point?lat=19.337904808525487&lon=81.42773437499979&hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /icon?variable=T_2M&forecast_hour=undefined HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:53476 - "GET /icon/bitmap?variable=T_2M&forecast_hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58380 - "GET /icon?variable=T_2M&forecast_hour=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43942 - "GET /icon/bitmap?variable=PMSL&forecast_hour=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39034 - "GET /icon/bitmap?variable=PMSL&forecast_hour=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52408 - "GET /icon/lam/forecast_hours HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37572 - "GET /wrf/forecast_hours HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53768 - "GET /icon/lam/forecast_hours HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58326 - "GET /icon/forecast_hours HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35908 - "GET /icon?variable=IMR&forecast_hour=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60248 - "GET /icon?variable=IMR&forecast_hour=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+DEBUG: Extracted RAINNC, shape: (182, 182), lat range: 9.50 to 24.39, lon range: 68.91 to 85.09
+INFO:     127.0.0.1:52330 - "GET /wrf?variable=IMR&hour=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49356 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49356 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /verification/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40908 - "GET /wrf/file_info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /icon?variable=T_2M&forecast_hour=undefined HTTP/1.1" 422 Unprocessable Entity
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+INFO:     127.0.0.1:32900 - "GET /radar/stations HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:32912 - "GET /icon/forecast_hours?variable=T_2M HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:32926 - "GET /wrf/forecast_hours HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:32942 - "GET /icon/lam/forecast_hours HTTP/1.1" 503 Service Unavailable
+WARNING:  Exceeded concurrency limit.
+INFO:     127.0.0.1:53476 - "GET /ensemble/forecast_hours HTTP/1.1" 503 Service Unavailable
+WARNING:  Exceeded concurrency limit.
+INFO:     127.0.0.1:32952 - "GET /ensemble/status HTTP/1.1" 503 Service Unavailable
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+INFO:     127.0.0.1:32956 - "GET /satellite/list HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:32960 - "GET /assimilation/status HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:32972 - "GET /assimilation/history HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:32986 - "GET /assimilation/radar/stats HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:33016 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33002 - "GET /assimilation/increment?variable=T2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32884 - "GET /icon/bitmap?variable=T_2M&forecast_hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32884 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32884 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32884 - "GET /status HTTP/1.1" 200 OK
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+INFO:     127.0.0.1:50890 - "GET /icon/bitmap?variable=T_2M&forecast_hour=0 HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50906 - "GET /icon/forecast_hours?variable=T_2M HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50918 - "GET /radar/stations HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50934 - "GET /wrf/forecast_hours HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50938 - "GET /icon/lam/forecast_hours HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:32884 - "GET /icon?variable=T_2M&forecast_hour=0 HTTP/1.1" 200 OK
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+INFO:     127.0.0.1:50954 - "GET /satellite/list HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50962 - "GET /assimilation/status HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50964 - "GET /assimilation/history HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50940 - "GET /ensemble/forecast_hours HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32884 - "GET /assimilation/radar/stats HTTP/1.1" 200 OK
+WARNING:  Exceeded concurrency limit.
+WARNING:  Exceeded concurrency limit.
+INFO:     127.0.0.1:50982 - "GET /status HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50984 - "GET /icon/forecast_hours?variable=T_2M HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50948 - "GET /ensemble/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50978 - "GET /assimilation/increment?variable=T2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50978 - "GET /icon/wind?forecast_hour=0&level=-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50978 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50978 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50978 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50978 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50978 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50978 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50978 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50978 - "GET /icon?variable=T_2M&forecast_hour=undefined HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:45718 - "GET /icon/bitmap?variable=T_2M&forecast_hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45718 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45718 - "GET /icon/lam?variable=t_2m&time_idx=0&level=-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45718 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45718 - "GET /icon/forecast_hours?variable=T_2M HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40910 - "GET /icon/wind?forecast_hour=0&level=-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/lam/bitmap?variable=t_2m&time_idx=0&level=-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon/lam/wind?time_idx=0&level=-1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40910 - "GET /icon/forecast_hours?variable=PMSL HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40910 - "GET /icon/forecast_hours?variable=T_2M HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40910 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40910 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=12 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=12 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46568 - "GET /icon/forecast_hours?variable=PMSL HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=21 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=21 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=11 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=11 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42124 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=14 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=14 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=17 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=17 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42124 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=23 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=23 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42124 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon?variable=T_2M&forecast_hour=4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon/bitmap?variable=T_2M&forecast_hour=4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42124 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon/bitmap?variable=T_2M&forecast_hour=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon?variable=T_2M&forecast_hour=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon/bitmap?variable=T_2M&forecast_hour=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon?variable=T_2M&forecast_hour=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42124 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon/bitmap?variable=T_2M&forecast_hour=13 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon?variable=T_2M&forecast_hour=13 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon/bitmap?variable=T_2M&forecast_hour=16 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon?variable=T_2M&forecast_hour=16 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42124 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon/bitmap?variable=T_2M&forecast_hour=19 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon?variable=T_2M&forecast_hour=19 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon/bitmap?variable=T_2M&forecast_hour=22 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon?variable=T_2M&forecast_hour=22 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42124 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon/bitmap?variable=T_2M&forecast_hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon?variable=T_2M&forecast_hour=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40902 - "GET /icon/bitmap?variable=T_2M&forecast_hour=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon?variable=T_2M&forecast_hour=3 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for connections to close. (CTRL+C to force quit)
+INFO:     127.0.0.1:40902 - "GET /icon/bitmap?variable=T_2M&forecast_hour=6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40894 - "GET /icon?variable=T_2M&forecast_hour=6 HTTP/1.1" 200 OK
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [22857]
